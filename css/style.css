@@ -81,7 +81,7 @@ h3 {
   padding: 0 24px;
 }
 a {
-  color: var(--gold);
+  color: var(--gold-text);
 }
 
 /* header */
@@ -137,7 +137,7 @@ header {
   overflow: hidden;
 }
 .hero .kicker {
-  color: var(--teal);
+  color: var(--teal-text);
   font-family: "IBM Plex Mono", monospace;
   font-size: 0.85rem;
   margin-bottom: 18px;
@@ -210,7 +210,7 @@ section {
 }
 .section-num {
   font-family: "IBM Plex Mono", monospace;
-  color: var(--gold);
+  color: var(--gold-text);
   font-size: 0.9rem;
 }
 .section-head h2 {
@@ -257,7 +257,7 @@ section {
 }
 .tl-year {
   font-family: "IBM Plex Mono", monospace;
-  color: var(--gold);
+  color: var(--gold-text);
   min-width: 64px;
 }
 .tl-title {
@@ -265,7 +265,7 @@ section {
   font-size: 1.15rem;
 }
 .tl-item[open] summary .tl-title {
-  color: var(--gold);
+  color: var(--gold-text);
 }
 .tl-body {
   color: var(--ink-dim);
@@ -305,7 +305,7 @@ section {
   width: 22px;
   height: 22px;
   flex: none;
-  color: var(--teal);
+  color: var(--teal-text);
 }
 .acc-chev {
   margin-left: auto;
@@ -347,7 +347,7 @@ section {
 }
 .tab-btn.active {
   color: var(--ink);
-  border-bottom-color: var(--gold);
+  border-bottom-color: var(--gold-text);
 }
 .tab-panel {
   display: none;
@@ -380,8 +380,8 @@ section {
   display: inline-block;
   font-family: "IBM Plex Mono", monospace;
   font-size: 0.72rem;
-  color: var(--teal);
-  border: 1px solid var(--teal);
+  color: var(--teal-text);
+  border: 1px solid var(--teal-text);
   border-radius: 20px;
   padding: 2px 9px;
   margin-top: 10px;
@@ -400,7 +400,7 @@ section {
   margin-bottom: 22px;
 }
 .glossary-search:focus {
-  outline: 2px solid var(--gold);
+  outline: 2px solid var(--gold-text);
   outline-offset: 1px;
 }
 .g-grid {
@@ -439,6 +439,6 @@ footer {
   border-top: 1px solid var(--line);
 }
 :focus-visible {
-  outline: 2px solid var(--gold);
+  outline: 2px solid var(--gold-text);
   outline-offset: 2px;
 }
