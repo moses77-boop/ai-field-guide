@@ -1,70 +1,140 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Artificial Intelligence — A Field Guide</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Artificial Intelligence — A Field Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="nav">
+        <div class="mark">AI — Field Guide</div>
+        <nav class="links">
+          <a href="#history">History</a><a href="#types">Types</a
+          ><a href="#toolkit">Toolkit</a><a href="#glossary">Glossary</a>
+        </nav>
+        <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">
+          Aa
+        </button>
+      </div>
+    </header>
+    <main>
+      <section class="hero wrap">
+        <div class="kicker">A living field guide</div>
+        <h1>What we mean when we say Artificial Intelligence</h1>
+        <p>
+          From symbolic logic in the 1950s to models that write code today — a
+          tour through how it began, how it's classified, and which tools are
+          actually worth your time.
+        </p>
+        <svg class="node-field" viewBox="0 0 340 340" aria-hidden="true">
+          <line x1="60" y1="70" x2="180" y2="140" />
+          <line x1="180" y1="140" x2="280" y2="90" />
+          <line x1="180" y1="140" x2="140" y2="250" />
+          <line x1="140" y1="250" x2="260" y2="270" />
+          <line x1="60" y1="70" x2="140" y2="250" />
+          <line x1="280" y1="90" x2="260" y2="270" />
+          <circle class="pulse" cx="60" cy="70" r="4" />
+          <circle
+            class="pulse"
+            cx="180"
+            cy="140"
+            r="4"
+            style="animation-delay: 0.6s"
+          />
+          <circle
+            class="pulse"
+            cx="280"
+            cy="90"
+            r="4"
+            style="animation-delay: 1.2s"
+          />
+          <circle
+            class="pulse"
+            cx="140"
+            cy="250"
+            r="4"
+            style="animation-delay: 1.8s"
+          />
+          <circle
+            class="pulse"
+            cx="260"
+            cy="270"
+            r="4"
+            style="animation-delay: 2.4s"
+          />
+        </svg>
+      </section>
 
-<header>
-  <div class="nav">
-    <div class="mark">AI — Field Guide</div>
-    <nav class="links">
-      <a href="#history">History</a><a href="#types">Types</a><a href="#toolkit">Toolkit</a><a href="#glossary">Glossary</a>
-    </nav>
-    <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">Aa</button>
-  </div>
-</header>
+      <section id="history" class="wrap">
+        <div class="section-head">
+          <span class="section-num">01</span>
+          <h2>A short history</h2>
+        </div>
+        <p class="lede">
+          Open a date to read what actually happened — and why it mattered for
+          what came after.
+        </p>
+        <ul class="timeline" id="timeline"></ul>
+      </section>
 
-<section class="hero wrap">
-  <div class="kicker">A living field guide</div>
-  <h1>What we mean when we say Artificial Intelligence</h1>
-  <p>From symbolic logic in the 1950s to models that write code today — a tour through how it began, how it's classified, and which tools are actually worth your time.</p>
-  <svg class="node-field" viewBox="0 0 340 340" aria-hidden="true">
-    <line x1="60" y1="70" x2="180" y2="140"/><line x1="180" y1="140" x2="280" y2="90"/>
-    <line x1="180" y1="140" x2="140" y2="250"/><line x1="140" y1="250" x2="260" y2="270"/>
-    <line x1="60" y1="70" x2="140" y2="250"/><line x1="280" y1="90" x2="260" y2="270"/>
-    <circle class="pulse" cx="60" cy="70" r="4"/><circle class="pulse" cx="180" cy="140" r="4" style="animation-delay:.6s"/>
-    <circle class="pulse" cx="280" cy="90" r="4" style="animation-delay:1.2s"/><circle class="pulse" cx="140" cy="250" r="4" style="animation-delay:1.8s"/>
-    <circle class="pulse" cx="260" cy="270" r="4" style="animation-delay:2.4s"/>
-  </svg>
-</section>
+      <section id="types" class="wrap">
+        <div class="section-head">
+          <span class="section-num">02</span>
+          <h2>Kinds of AI</h2>
+        </div>
+        <p class="lede">
+          Two different ways people slice "AI": by what it can do, and by how
+          it's built.
+        </p>
+        <div id="typesList"></div>
+      </section>
 
-<section id="history" class="wrap">
-  <div class="section-head"><span class="section-num">01</span><h2>A short history</h2></div>
-  <p class="lede">Open a date to read what actually happened — and why it mattered for what came after.</p>
-  <ul class="timeline" id="timeline"></ul>
-</section>
+      <section id="toolkit" class="wrap">
+        <div class="section-head">
+          <span class="section-num">03</span>
+          <h2>What to actually use</h2>
+        </div>
+        <p class="lede">
+          A working set, sorted by what you're trying to get done.
+        </p>
+        <div class="tabs" id="tabs"></div>
+        <div id="tabPanels"></div>
+      </section>
 
-<section id="types" class="wrap">
-  <div class="section-head"><span class="section-num">02</span><h2>Kinds of AI</h2></div>
-  <p class="lede">Two different ways people slice "AI": by what it can do, and by how it's built.</p>
-  <div id="typesList"></div>
-</section>
+      <section id="glossary" class="wrap">
+        <div class="section-head">
+          <span class="section-num">04</span>
+          <h2>Glossary</h2>
+        </div>
+        <p class="lede">Type to filter.</p>
+        <input
+          class="glossary-search"
+          id="gSearch"
+          placeholder="Search terms — e.g. 'transformer', 'bias', 'token'…"
+          aria-label="Search glossary"
+        />
+        <dl class="g-grid" id="gGrid"></dl>
+        <p class="g-empty" id="gEmpty">No terms match that search.</p>
+      </section>
+    </main>
 
-<section id="toolkit" class="wrap">
-  <div class="section-head"><span class="section-num">03</span><h2>What to actually use</h2></div>
-  <p class="lede">A working set, sorted by what you're trying to get done.</p>
-  <div class="tabs" id="tabs"></div>
-  <div id="tabPanels"></div>
-</section>
+    <footer class="wrap">
+      Built as a field guide, not gospel — the field moves fast enough that some
+      of this will be outdated within a year.
+    </footer>
 
-<section id="glossary" class="wrap">
-  <div class="section-head"><span class="section-num">04</span><h2>Glossary</h2></div>
-  <p class="lede">Type to filter.</p>
-  <input class="glossary-search" id="gSearch" placeholder="Search terms — e.g. 'transformer', 'bias', 'token'…" aria-label="Search glossary">
-  <dl class="g-grid" id="gGrid"></dl>
-  <p class="g-empty" id="gEmpty">No terms match that search.</p>
-</section>
-
-<footer class="wrap">Built as a field guide, not gospel — the field moves fast enough that some of this will be outdated within a year.</footer>
-
-<script src="js/data.js"></script>
-<script src="js/script.js"></script>
-</body>
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+  </body>
 </html>
