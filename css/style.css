@@ -33,6 +33,8 @@
   --bg-2: #1e2430;
   --card: #212836;
   --line: #333b4d;
+  --gold-text: #c9a24b;
+  --teal-text: #7bbdb8;
 }
 :root[data-theme="light"] {
   --ink: #1e2028;
@@ -41,6 +43,8 @@
   --bg-2: #eae4d4;
   --card: #fbf9f2;
   --line: #dad3be;
+  --gold-text: #7a5c0c;
+  --teal-text: #2f6b68;
 }
 * {
   margin: 0;
