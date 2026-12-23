@@ -8,6 +8,7 @@
   :root:not([data-theme="dark"]){ --ink:#1E2028; --ink-dim:#5B5A52; --bg:#F3EFE4; --bg-2:#EAE4D4; --card:#FBF9F2; --line:#DAD3BE; }
 }
 :root[data-theme="dark"]{ --ink:#EDE8DC; --ink-dim:#B9B2A0; --bg:#161A23; --bg-2:#1E2430; --card:#212836; --line:#333B4D; }
+:root[data-theme="light"]{ --ink:#1E2028; --ink-dim:#5B5A52; --bg:#F3EFE4; --bg-2:#EAE4D4; --card:#FBF9F2; --line:#DAD3BE; }
 *{margin:0;padding:0;box-sizing:border-box;}
 html{scroll-behavior:smooth; scroll-padding-top:env(safe-area-inset-top,0px);}
 body{
